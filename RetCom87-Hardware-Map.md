@@ -1,6 +1,6 @@
 # J1 - XBus265 Connector
  
-P70/CS0B: Game controllers, soundchip 
+P70/CS0B: Game controllers, soundchip  
 P71/CS1B: Video chip
 
 # J3 - P4x Connector
