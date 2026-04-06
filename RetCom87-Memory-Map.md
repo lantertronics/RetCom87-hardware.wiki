@@ -16,8 +16,8 @@ Aaron used a 74HC573 for tri-state buffering the controller inputs (one for each
  
 DF10: Data Send for YM2149 soundchip #1  
 DF11: Register Select for YM2149 soundchip #1   
-DF14: Data Send for YM2149 soundchip  #2  
-DF15: Register Select for YM2149 soundchip #2  
+DF12: Data Send for YM2149 soundchip  #2  
+DF13: Register Select for YM2149 soundchip #2  
  
 # Video
  
