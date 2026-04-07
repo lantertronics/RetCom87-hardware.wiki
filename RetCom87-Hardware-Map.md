@@ -23,7 +23,7 @@ Pins 8 and 9: Serial Port 3 (monitor terminal communications over USB)
 # J5 - P6x Connector
  
 Pin 3, P60/RDX0:   
-Pin 4, P61/TXD0: 
+Pin 4, P61/TXD0:  
 Pin 5, P62/RXD1:  
 Pin 6, P63/TXD1:  
 Pin 7, P64/RXD2: (planned) Mouse clock (negative edge triggered interrupt)  
