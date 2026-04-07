@@ -6,9 +6,9 @@ P71/CS1B: Video chip
 # J3 - P4x Connector
  
 Pin 3, P40/NMIB: Soundchip interrupt (active low, level sensitive)  
-Pin 3, P40/NMIB: Keyboard clock in Rohan's FORTH
-Pin 4, IRQB: Videochip interrupt (active low, level sensitive)
-Pin 5, P42: Keyboard data in Rohan's FORTH
+Pin 3, P40/NMIB: Keyboard clock in Rohan's FORTH. 
+Pin 4, IRQB: Videochip interrupt (active low, level sensitive). 
+Pin 5, P42: Keyboard data in Rohan's FORTH. 
 Pin 6, P43/FA15: SXB ROM select  
 Pin 7, P44/FAMS: SXB ROM select
 
