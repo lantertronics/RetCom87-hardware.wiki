@@ -6,7 +6,9 @@ P71/CS1B: Video chip
 # J3 - P4x Connector
  
 Pin 3, P40/NMIB: Soundchip interrupt (active low, level sensitive)  
+Pin 3, P40/NMIB: Keyboard clock in Rohan's FORTH 
 Pin 4, IRQB: Videochip interrupt (active low, level sensitive)  
+Pin 5, P42: Keyboard data in Rohan's FORTH
 Pin 6, P43/FA15: SXB ROM select  
 Pin 7, P44/FAMS: SXB ROM select
 
@@ -25,6 +27,6 @@ Pin 3, P60/RDX0: Mouse clock (positive edge triggered interrupt, so needs an inv
 Pin 4, P61/TXD0: Mouse data  
 Pin 5, P62/RXD1:  
 Pin 6, P63/TXD1:  
-Pin 7, P64/RXD2: Keyboard clock (negativeedge triggered interrupt)  
-Pin 8, P65/TXD2: Keyboard data  
+Pin 7, P64/RXD2: Originally planned keyboard clock (negativeedge triggered interrupt)  
+Pin 8, P65/TXD2: Originally planned keyboard data  
 Pins 8 and 9: Serial Port 3 (monitor terminal communications over USB)
